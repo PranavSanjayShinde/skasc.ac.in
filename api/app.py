@@ -85,7 +85,7 @@ def google_form():
                         if (distance <= maxDistance) {{
                             document.getElementById('form-container').innerHTML = `
                                 <iframe 
-                                    src="https://forms.gle/uR5Mud1EWCBZkrjSA"
+                                    src="https://forms.gle/K4siyxwjpYndTe1H6"
                                     width="640" height="520" frameborder="0">
                                     Loading…
                                 </iframe>`;
